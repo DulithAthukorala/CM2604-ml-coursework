@@ -1,0 +1,17 @@
+{
+  "KNN": {
+    "metric": "manhattan",
+    "n_neighbors": 29,
+    "weights": "uniform"
+  },
+  "LogisticRegression": {
+    "C": 0.1,
+    "penalty": "l1"
+  },
+  "RandomForest": {
+    "max_depth": 10,
+    "max_features": "log2",
+    "min_samples_leaf": 5,
+    "n_estimators": 300
+  }
+}

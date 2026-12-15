@@ -1,0 +1,4 @@
+model,baseline,smote_only,smote_and_tuning
+KNN,0.546,0.564,0.616
+LogisticRegression,0.594,0.63,0.632
+RandomForest,0.545,0.579,0.635
