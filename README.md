@@ -12,7 +12,6 @@ Finding likely churners early lets a company contact them before they leave. Onl
 - Raw file: `data/Telco-Customer-Churn.csv`
 
 ## Main findings from the data
-![Churn rate by category](outputs/eda/04_churn_rate_by_category.png)
 
 - **Contract** is the strongest signal: 42.7% of month-to-month customers churn, but only 2.8% on two-year contracts.
 - **Fibre optic** (41.9%) and **electronic cheque** (45.3%) customers churn more than others.
@@ -42,8 +41,6 @@ Scaling, encoding and SMOTE are inside the pipeline, so they are fitted on train
 
 - Random Forest was selected by cross-validation F1 (0.635). Logistic Regression was very close (0.632), so the two are practically tied.
 - SMOTE and tuning raised recall and F1 for every model, but lowered precision and accuracy.
-
-![ROC curves](outputs/results/roc_curves.png)
 
 ### Best hyperparameters
 | Model | Values |
